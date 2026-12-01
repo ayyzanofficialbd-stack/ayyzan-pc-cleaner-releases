@@ -17,6 +17,14 @@
 Get-FileHash .\AyyzanPCCleaner_Setup_1.1.0.exe -Algorithm SHA256
 ```
 
+## নীতিমালা
+- **[প্রাইভেসি পলিসি](https://www.ayyzan.com/privacy-policy.html)** — অ্যাপ কী তথ্য ব্যবহার করে আর কী কখনো সংগ্রহ করে না
+- **[রিফান্ড পলিসি](https://www.ayyzan.com/refund-policy.html)** — কেনার ৭ দিনের মধ্যে রিফান্ডের নিয়ম ও আবেদনের পদ্ধতি
+- **ব্যবহারকারী লাইসেন্স চুক্তি (EULA)** — ইনস্টলের সময় এবং অ্যাপের *সেটিংস ও লাইসেন্স* পেজে দেখা যায়
+
+## সাপোর্ট
+✉ [ayyzanofficialbd@gmail.com](mailto:ayyzanofficialbd@gmail.com) • WhatsApp: [01829110203](https://wa.me/8801829110203) • 🌐 [www.ayyzan.com](https://www.ayyzan.com)
+
 ---
 এই রিপোজিটরিতে শুধু প্রকাশিত ইনস্টলার ও আপডেট তথ্য (`version.json`) থাকে — অ্যাপটি অটো-আপডেটের জন্য এটি পড়ে। অনুগ্রহ করে `version.json` বদলাবেন না।
 
